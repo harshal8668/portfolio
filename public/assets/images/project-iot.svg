@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <rect width="800" height="480" fill="#0f0f1a"/>
+  <rect x="40" y="40" width="720" height="400" rx="16" fill="#151525" stroke="url(#grad)" stroke-width="2"/>
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="800" y2="480">
+      <stop offset="0%" stop-color="#00bbf9"/>
+      <stop offset="100%" stop-color="#00f5d4"/>
+    </linearGradient>
+  </defs>
+  <text x="400" y="180" text-anchor="middle" fill="#00bbf9" font-family="monospace" font-size="24" font-weight="bold">IoT Cold Storage</text>
+  <text x="400" y="220" text-anchor="middle" fill="#00f5d4" font-family="monospace" font-size="14">Real-time Monitoring System</text>
+  <rect x="150" y="280" width="500" height="120" rx="8" fill="#0a0a12" stroke="#00f5d440" stroke-width="1"/>
+  <polyline points="170,370 230,320 310,340 390,290 470,310 550,270 630,300" stroke="#00f5d4" stroke-width="2" fill="none"/>
+  <circle cx="630" cy="300" r="4" fill="#00f5d4"/>
+  <text x="170" y="305" fill="#666" font-size="11">Temperature</text>
+  <text x="170" y="325" fill="#00f5d4" font-size="20" font-weight="bold">4.2 deg C</text>
+  <text x="350" y="305" fill="#666" font-size="11">Humidity</text>
+  <text x="350" y="325" fill="#00bbf9" font-size="20" font-weight="bold">72%</text>
+</svg>

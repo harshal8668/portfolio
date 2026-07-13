@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <rect width="640" height="360" fill="#0f0f1a"/>
+  <rect x="20" y="20" width="600" height="320" rx="12" fill="#151525"/>
+  <circle cx="320" cy="150" r="50" fill="#00f5d420" stroke="#00f5d4" stroke-width="2"/>
+  <text x="320" y="158" text-anchor="middle" fill="#00f5d4" font-family="monospace" font-size="32" font-weight="bold">HB</text>
+  <text x="320" y="230" text-anchor="middle" fill="#888" font-family="monospace" font-size="14">Intro Video Placeholder</text>
+  <text x="320" y="260" text-anchor="middle" fill="#555" font-size="11">Replace with /assets/videos/intro.mp4</text>
+  <polygon points="300,200 300,230 330,215" fill="#00f5d4" opacity="0.6"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <rect width="800" height="480" fill="#0f0f1a"/>
+  <rect x="40" y="40" width="720" height="400" rx="16" fill="#151525" stroke="url(#grad)" stroke-width="2"/>
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="800" y2="480">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="50%" stop-color="#9b5de5"/>
+      <stop offset="100%" stop-color="#f15bb5"/>
+    </linearGradient>
+  </defs>
+  <text x="400" y="200" text-anchor="middle" fill="#00f5d4" font-family="monospace" font-size="28" font-weight="bold">Growmate</text>
+  <text x="400" y="240" text-anchor="middle" fill="#9b5de5" font-family="monospace" font-size="16">ML Crop Recommendation and Disease Detection</text>
+  <circle cx="200" cy="340" r="40" fill="#00f5d420" stroke="#00f5d4" stroke-width="1"/>
+  <circle cx="400" cy="340" r="40" fill="#9b5de520" stroke="#9b5de5" stroke-width="1"/>
+  <circle cx="600" cy="340" r="40" fill="#f15bb520" stroke="#f15bb5" stroke-width="1"/>
+  <text x="200" y="345" text-anchor="middle" fill="#00f5d4" font-size="12">1</text>
+  <text x="400" y="345" text-anchor="middle" fill="#9b5de5" font-size="12">2</text>
+  <text x="600" y="345" text-anchor="middle" fill="#f15bb5" font-size="12">3</text>
+</svg>
