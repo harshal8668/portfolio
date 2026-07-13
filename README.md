@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Harshal Borkar — Software Developer Portfolio
 
 A premium, dark-themed personal portfolio website built with React, Tailwind CSS, and Framer Motion. Designed to showcase skills, projects, experience, and achievements with smooth animations and a modern glassmorphism aesthetic.
@@ -125,3 +126,7 @@ Update GitHub and LinkedIn URLs in `portfolioData.js` → `personalInfo.social`.
 ## License
 
 Private portfolio project. All rights reserved.
+=======
+# portfolio
+It contains codebase related to my portfolio, built using ReactJS, TailwindCSS &amp; Framer Motion
+>>>>>>> 8a517c19c6e5d0e21582be48bb9455979031c611
