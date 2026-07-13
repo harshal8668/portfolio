@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+https://portfolio-azure-omega-24.vercel.app/
 # Harshal Borkar — Software Developer Portfolio
 
 A premium, dark-themed personal portfolio website built with React, Tailwind CSS, and Framer Motion. Designed to showcase skills, projects, experience, and achievements with smooth animations and a modern glassmorphism aesthetic.
