@@ -1,9 +1,13 @@
 import { motion } from 'framer-motion';
+import { VscVscodeInsiders,VscGithubInverted  } from "react-icons/vsc";
+import { TbBrandNetbeans } from "react-icons/tb";
 import {
   SiPython, SiJavascript, SiHtml5, SiReact,
   SiFlask, SiPhp, SiMysql, SiGit, SiLinux, SiCplusplus,
+  SiMongodb,SiPostgresql,SiCursor,SiPostman,SiSwagger,SiVercel  
 } from 'react-icons/si';
-import { FaJava, FaCss3, FaDatabase, FaBrain, FaCloud, FaCode, FaChartBar, FaMicrochip, FaBug, FaCodeBranch, FaServer } from 'react-icons/fa';
+import { TbBrandVisualStudio } from "react-icons/tb";
+import { FaJava, FaCss3, FaDatabase, FaBrain, FaCloud, FaCode, FaChartBar, FaMicrochip, FaBug, FaCodeBranch, FaServer,FaGitlab  } from 'react-icons/fa';
 import { skills } from '../../data/portfolioData';
 import SectionHeading from '../ui/SectionHeading';
 import GlassCard from '../ui/GlassCard';
@@ -20,13 +24,24 @@ const iconMap = {
   flask: SiFlask,
   php: SiPhp,
   mysql: SiMysql,
+  mongodb:SiMongodb,
+  postgres:SiPostgresql,
   git: SiGit,
   linux: SiLinux,
   cplusplus: SiCplusplus,
   database: FaDatabase,
   brain: FaBrain,
   cloud: FaCloud,
+  vscode:VscVscodeInsiders,
+  visualstudio:TbBrandVisualStudio,
+  github:VscGithubInverted,
+  netbeans:TbBrandNetbeans,
+  gitlab:FaGitlab,
+  postman:SiPostman,
+  swagger:SiSwagger,
+  vercel:SiVercel,
   code: FaCode,
+  cursor:SiCursor,
   chart: FaChartBar,
   chip: FaMicrochip,
   debug: FaBug,
